@@ -40,7 +40,7 @@ CODE_REVEAL_MARKER = "◊"
 CODE_REVEAL_INITIAL_DELAY_MS = 120
 CODE_REVEAL_STEP_DELAY_MS = 105
 
-SITE_URL = "https://www.yankehu-ai.me/"
+SITE_URL = "https://liuheng.yankehu-ai.me/"
 SITE_BASE = "/"
 UPDATES_FEED_LIMIT = 10
 UPDATE_IGNORED_FILES = {"_index.md", "subscribe.md"}
