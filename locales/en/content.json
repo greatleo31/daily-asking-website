@@ -28,11 +28,11 @@
 
   "roadmap.intro": { "message": "A transparent view of what's next. This is not a promise list — progress is tracked by the actual commits in the repository.", "context": "Roadmap page intro" },
   "roadmap.done.title": { "message": "Shipped", "context": "Roadmap section title" },
-  "roadmap.done.body": { "message": "Evidence notes & the local follow-up engine · Growth map (search / filters / completeness) · Studio (resume bullets / weekly reports / interview cards) · BYOK optional AI with outbound disclosure · Four-stage growth companion · In-app update mechanism.", "context": "Roadmap section body" },
+  "roadmap.done.body": { "message": "Evidence notes & the local follow-up engine · Growth map (search / filters / completeness) · Studio (resume bullets / weekly reports / interview cards) · BYOK optional AI with outbound disclosure · Four-stage growth companion · In-app updates & release signing · Local record import & export (JSON v2 / Markdown).", "context": "Roadmap section body" },
   "roadmap.doing.title": { "message": "In progress", "context": "Roadmap section title" },
   "roadmap.doing.body": { "message": "Product website & docs · Polishing the companion experience (early design of quotes and monthly chapters).", "context": "Roadmap section body" },
   "roadmap.ideas.title": { "message": "Ideas", "context": "Roadmap section title" },
-  "roadmap.ideas.body": { "message": "Companion 'maturity without graduation': monthly chapters and a small collectible each month · Richer export formats (Markdown / PDF sharing) · More artifact templates.", "context": "Roadmap section body" },
+  "roadmap.ideas.body": { "message": "Companion 'maturity without graduation': monthly chapters and a small collectible each month · Richer export formats (PDF sharing) · More artifact templates.", "context": "Roadmap section body" },
   "roadmap.nongoals.title": { "message": "Non-goals", "context": "Roadmap section title" },
   "roadmap.nongoals.body": { "message": "Accounts · Cloud sync · Telemetry · Subscriptions and ads. These are not unscheduled — they are principles.", "context": "Roadmap section body" }
 }

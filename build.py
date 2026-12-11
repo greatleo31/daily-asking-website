@@ -358,6 +358,8 @@ def iter_markdown_files() -> list[Path]:
         for filename in files:
             if not filename.endswith(".md"):
                 continue
+            if root_path == ROOT and filename.upper() == "README.MD":
+                continue
             path = root_path / filename
             markdown_files.append(path)
     return markdown_files
